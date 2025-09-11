@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">MyFirstAndroidApp</string>
     <string name="title">Willcommen</string>
     <string name="button_text">Betreten</string>
 </resources>
