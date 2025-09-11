@@ -24,7 +24,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource // Importar stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp // Para el espaciado
-import com.example.myfirstandroidapp.R
 import com.example.myfirstandroidapp.ui.theme.MyFirstAndroidAppTheme
 
 class MainActivity : ComponentActivity() {
